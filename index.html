@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Свадьба Азамата и Эльвиры</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,400&family=Montserrat:wght@200;400&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { margin: 0; background-color: #fdfaf6; font-family: 'Montserrat', sans-serif; color: #4a4a4a; overflow-x: hidden; }
+        
+        /* Секции */
+        .page-section { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 100px 20px; text-align: center; }
+        
+        /* Анимация */
+        .fade-in { animation: fadeIn 2s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        
+        .floral-top { font-size: 3rem; color: #c08081; margin-bottom: 20px; }
+        h1 { font-family: 'Cormorant Garamond', serif; font-size: 4rem; color: #7f8c8d; margin: 0; }
+        .date { font-size: 1.4rem; letter-spacing: 6px; color: #a3a3a3; margin: 20px 0; }
+        
+        /* Календарь */
+        .calendar-wrap { background: white; padding: 50px; border: 1px solid #eee; margin: 50px 0; box-shadow: 0 10px 20px rgba(0,0,0,0.03); }
+        .grid { display: grid; grid-template-columns: repeat(7, 40px); gap: 10px; margin-top: 20px; justify-content: center; }
+        .day { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; }
+        .heart-frame { border: 1.5px solid #c08081; border-radius: 50%; width: 35px; height: 35px; display: flex; align-items: center; justify-content: center; color: #c08081; font-weight: 600; }
+        
+        .address-box { font-size: 1.3rem; margin: 30px 0; }
+        .btn { display: inline-block; padding: 20px 50px; background: #7f8c8d; color: white; text-decoration: none; font-size: 0.9rem; letter-spacing: 4px; transition: 0.5s; }
+        .btn:hover { background: #5f6a6b; }
+    </style>
+</head>
+<body>
+
+    <section class="page-section fade-in">
+        <div class="floral-top">⚜</div>
+        <h1>Азамат & Эльвира</h1>
+        <div class="date">18 июля 2026</div>
+        <p>Мы будем счастливы видеть вас</p>
+        <a href="#event" style="margin-top: 50px; color: #7f8c8d;">↓ Листать вниз</a>
+    </section>
+
+    <section id="event" class="page-section">
+        <div class="calendar-wrap">
+            <h2 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem;">Июль 2026</h2>
+            <div class="grid">
+                <div class="day">Пн</div><div class="day">Вт</div><div class="day">Ср</div><div class="day">Чт</div><div class="day">Пт</div><div class="day">Сб</div><div class="day">Вс</div>
+                <div class="day"></div><div class="day"></div><div class="day">1</div><div class="day">2</div><div class="day">3</div><div class="day">4</div><div class="day">5</div>
+                <div class="day">6</div><div class="day">7</div><div class="day">8</div><div class="day">9</div><div class="day">10</div><div class="day">11</div><div class="day">12</div>
+                <div class="day">13</div><div class="day">14</div><div class="day">15</div><div class="day">16</div><div class="day">17</div>
+                <div class="day"><div class="heart-frame">18</div></div>
+                <div class="day">19</div><div class="day">20</div><div class="day">21</div><div class="day">22</div><div class="day">23</div><div class="day">24</div><div class="day">25</div>
+            </div>
+        </div>
+
+        <div class="address-box">
+            <p>Место торжества:</p>
+            <strong style="font-size: 1.8rem; color: #8a9a5b;">Ресторан «Хванчкара»</strong><br>
+            г. Балашиха, ул. Советская, д. 36
+        </div>
+        
+        <a href="https://yandex.ru/maps/?text=Балашиха+Советская+36+ресторан+Хванчкара" class="btn">ПРОЛОЖИТЬ МАРШРУТ</a>
+    </section>
+
+</body>
+</html>
